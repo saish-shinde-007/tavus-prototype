@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html, body {
+  background: #05050a;
+  color: #e9e9f1;
+}
+
+.noise {
+  background-image: radial-gradient(circle at 20% 20%, rgba(124,92,255,0.15), transparent 40%),
+                    radial-gradient(circle at 80% 30%, rgba(34,211,238,0.12), transparent 45%),
+                    radial-gradient(circle at 50% 90%, rgba(236,72,153,0.10), transparent 50%);
+}
+
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.glass {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #7c5cff, #22d3ee);
+  color: #0a0a0f;
+  font-weight: 600;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.btn-primary:hover { transform: translateY(-1px); box-shadow: 0 10px 30px -10px rgba(124,92,255,0.7); }
+
+.gradient-text {
+  background: linear-gradient(90deg, #fff, #c4b5fd 40%, #67e8f9);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
